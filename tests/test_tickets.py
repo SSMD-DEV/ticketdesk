@@ -12,5 +12,8 @@ class TestPriorite(unittest.TestCase):
         with self.assertRaises(ValueError):
             niveau_priorite("inconnue")
 
+    def test_critique(self):
+        self.assertEqual(niveau_priorite("critique"), 4)
+
 if __name__ == "__main__":
     unittest.main()
